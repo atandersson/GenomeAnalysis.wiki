@@ -10,4 +10,4 @@
 | April 24 | Writing code for Trinity for RNA Assembly (paired and unpaired sequences) and running it successfully. Modifying config file for SOAPdenovo and rerunning assembly and gap closer successfully. |
 | April 26 | Modifying SPAdes parameters and running it successfully. |
 | May 3 | Writing code for MUMmer and running it successfully. |
-| May 6 | Writing code for Maker2 and running it over night. |
+| May 7 | Writing code for Maker2 and running it over night. |
