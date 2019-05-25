@@ -1,4 +1,18 @@
-* Testing 1
-* Testing 2
-  * Testing A
-  * Testing B
+* [Home page](https://github.com/atandersson/GenomeAnalysis/wiki)
+* [Introduction](https://github.com/atandersson/GenomeAnalysis/wiki/Introduction)
+* [Project plan](https://github.com/atandersson/GenomeAnalysis/wiki/Project-plan)
+* [Analyses](https://github.com/atandersson/GenomeAnalysis/wiki/Analyses)
+  * [Data Collection](https://github.com/atandersson/GenomeAnalysis/wiki/Data-Collection)
+  * [Reads Quality Control](https://github.com/atandersson/GenomeAnalysis/wiki/Reads-Quality-Control)
+  * [Reads Preprocessing](https://github.com/atandersson/GenomeAnalysis/wiki/Reads-Preprocessing)
+  * [DNA Assembly](https://github.com/atandersson/GenomeAnalysis/wiki/DNA-Assembly)
+    * [SOAPdenovo](https://github.com/atandersson/GenomeAnalysis/wiki/SOAPdenovo)
+    * [SPAdes](https://github.com/atandersson/GenomeAnalysis/wiki/SPAdes)
+  * [DNA Assembly Validation](https://github.com/atandersson/GenomeAnalysis/wiki/DNA-Assembly-Validation)
+  * [RNA Assembly](https://github.com/atandersson/GenomeAnalysis/wiki/RNA-Assembly)
+  * [Annotation](https://github.com/atandersson/GenomeAnalysis/wiki/Annotation)
+  * [Aligner](https://github.com/atandersson/GenomeAnalysis/wiki/Aligner)
+  * [Differential Expression](https://github.com/atandersson/GenomeAnalysis/wiki/Differential-Expression)
+* [Results](https://github.com/atandersson/GenomeAnalysis/wiki/Results)
+* [Discussion](https://github.com/atandersson/GenomeAnalysis/wiki/Discussion)
+* [Daily Work Log](https://github.com/atandersson/GenomeAnalysis/wiki/Daily-Work-Log)
