@@ -18,4 +18,6 @@
 | May 17 | Running TopHat successfully on entire dataset. Modifying code for TopHat to run on subsets (fore- and hindlimb CS15, CS16, CS17) and running it unsuccessfully. |
 | May 18 | Modifying code for TopHat to run on subsets (fore- and hindlimb CS15, CS16, CS17), this time with paired reads only, and running it successfully. Running HTSeq successfully. |
 | May 20 | Writing code for DESeq2 in R, but unable to run it. Implementing own Z-scoring and visualizing results with a heatmap. |
-| May 21 | Trying to use DESeq2 with a new approach, but it didn't work. Editing the GitHub wiki. UPPMAX support found the solution to the Augustus problem: Maker and Augustus uses different version of Perl -> load Maker only as it includes Augustus |
+| May 21 | Trying to use DESeq2 with a new approach, but it didn't work. Editing the GitHub wiki. UPPMAX support found the solution to the Augustus problem: Maker and Augustus uses different version of Perl -> load Maker only as it includes Augustus. |
+| May 23 | Running DESeq2 successfully in R. |
+| May 24 | Working on Wiki, including adding the necessary subpages. |
