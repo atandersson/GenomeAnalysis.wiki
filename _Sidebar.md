@@ -1,4 +1,4 @@
-* [Home page](https://github.com/atandersson/GenomeAnalysis/wiki)
+* [Home](https://github.com/atandersson/GenomeAnalysis/wiki)
 * [Introduction](https://github.com/atandersson/GenomeAnalysis/wiki/Introduction)
 * [Project plan](https://github.com/atandersson/GenomeAnalysis/wiki/Project-plan)
 * [Analyses](https://github.com/atandersson/GenomeAnalysis/wiki/Analyses)
