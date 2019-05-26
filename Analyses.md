@@ -1,8 +1,8 @@
 In this section, the different analyses are presented. There will be a brief explanation on how each method works as well as how it was implemented in this project.
 
 * [Data Collection](https://github.com/atandersson/GenomeAnalysis/wiki/Data-Collection)
-* [Reads Quality Control](https://github.com/atandersson/GenomeAnalysis/wiki/Reads-Quality-Control)
 * [Reads Preprocessing](https://github.com/atandersson/GenomeAnalysis/wiki/Reads-Preprocessing)
+* [Reads Quality Control](https://github.com/atandersson/GenomeAnalysis/wiki/Reads-Quality-Control)
 * [DNA Assembly](https://github.com/atandersson/GenomeAnalysis/wiki/DNA-Assembly)
   * [SOAPdenovo](https://github.com/atandersson/GenomeAnalysis/wiki/SOAPdenovo)
   * [SPAdes](https://github.com/atandersson/GenomeAnalysis/wiki/SPAdes)
