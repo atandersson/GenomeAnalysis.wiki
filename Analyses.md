@@ -1,4 +1,4 @@
-In this section, the different analyses are presented. There will be a brief explanation on how each method works as well as how it was implemented in this project.
+In this section, the different analyses are presented. Each subpage contains a brief explanation on how each method works as well as how it was implemented in this project.
 
 * [Data Collection](https://github.com/atandersson/GenomeAnalysis/wiki/Data-Collection)
 * [Reads Preprocessing](https://github.com/atandersson/GenomeAnalysis/wiki/Reads-Preprocessing)
