@@ -6,4 +6,4 @@
 
 **Welcome to my Wiki for the Genome Analysis course!**
 
-Here you will find everything regarding my work in this course. Please use the sidebar to the right to navigate through my Wiki. If you believe anything is missing or something is unclear, please send an e-mail to my address above.
+Here you will find everything regarding my work in this course. Please use the sidebar to the right to navigate through my Wiki. If you believe anything is missing or something is unclear, please send an email to my address above.
