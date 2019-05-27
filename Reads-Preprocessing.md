@@ -1,3 +1,5 @@
 Sequences produced on the Illumina HiSeq 2500 platform contain adapters and are not necessarily of good quality. Removing present adapters and the low quality base-calls from the reads is an essential step when working with short-reads. This is sometimes done automatically by the assembler, but not always. If that is the case, Reads Preprocessing is required. To save some time, most of our reads were already preprocessed except for a few. Of course, these reads needed preprocessing as well.
 
+---
+
 The [Trimmomatic](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf) software was used for Reads Preprocessing. There were only two RNA-seq read files in need of preprocessing. The first file contained forward reads and the second file contained reverse reads. Trimmomatic was available in UPPMAX and was ran using [this](https://github.com/atandersson/GenomeAnalysis/blob/master/code/sbatch_2_rp_rna_seq_raw.sh) code.
