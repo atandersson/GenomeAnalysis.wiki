@@ -3,3 +3,7 @@ After we have an assembled genome, the next step is to predict what genetic elem
 [Maker2](https://reslp.github.io/blog/My-MAKER-Pipeline/) is a good way to manually annotate the genome. As the number of scaffolds was high, both for SOAPdenovo and SPAdes, I went with the reference genome for annotation and the other analyses following it.
 
 This is what I did in Maker2:
+
+```sh
+Test
+```
