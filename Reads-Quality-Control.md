@@ -1,4 +1,6 @@
-Before using the trimmed read data, it is always good to do Reads Quality Control (RQC). By checking the quality, we can find data that is of worse quality which can be removed early on in our project which will improve the overall quality of our project. 
+Before using the trimmed read data, it is always good to do Reads Quality Control (RQC). By checking the quality, we can find data that is of worse quality which can be removed early on in our project which will improve the overall quality of our project.
+
+---
 
 The software [FastQC](https://wiki.hpcc.msu.edu/display/Bioinfo/FastQC+Tutorial) was used for RQC as it is suitable for Illumina short reads. FASTQC was used on the following five datasets:
 * WGS reads ([code](https://github.com/atandersson/GenomeAnalysis/blob/master/code/sbatch_1_rqc_wgs.sh))
