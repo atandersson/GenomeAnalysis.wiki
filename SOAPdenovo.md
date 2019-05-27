@@ -1,1 +1,3 @@
-Coming soon.
+[SOADdenovo](https://vcru.wisc.edu/simonlab/bioinformatics/programs/soap/SOAPdenovo2MANUAL.txt) is a software which in a first step uses trimmed reads to assemble larger scaffolds and smaller contigs. SOAPdenovo also has a second optional step, GapCloser, which will use the contigs to fill in the gaps of the scaffolds to improve the quality of the assembly.
+
+Code for the first step of the assembly can be found [here](https://github.com/atandersson/GenomeAnalysis/blob/master/code/sbatch_3_soapdenovo_assembly_wgs.sh) and code for the GapCloser step can be found [here](https://github.com/atandersson/GenomeAnalysis/blob/master/code/sbatch_3_soapdenovo_gapcloser_wgs.sh).
