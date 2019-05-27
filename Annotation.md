@@ -100,7 +100,7 @@ $ zff2augustus_gbk.pl > augustus.gb
 As there were 25 genes, 13 was used for training and 12 for testing:
 
 ```sh
-$ perl randomSplit.pl augustus.gbk 100
+$ perl randomSplit.pl augustus.gbk 13
 ```
 As a student, I did not have write access to the config folder in UPPMAX that is used for AUGUSTUS. Instead, I copied the entire config folder and enabled read and write access to that folder. Then I changed the AUGUSTUS config path:
 
