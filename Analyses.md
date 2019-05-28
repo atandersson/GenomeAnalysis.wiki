@@ -9,3 +9,5 @@ In this section, the different analyses are presented. Each subpage contains a b
 * [Annotation](https://github.com/atandersson/GenomeAnalysis/wiki/Annotation)
 * [Aligner](https://github.com/atandersson/GenomeAnalysis/wiki/Aligner)
 * [Differential Expression](https://github.com/atandersson/GenomeAnalysis/wiki/Differential-Expression)
+
+![](https://github.com/atandersson/GenomeAnalysis/blob/master/Pipeline_paper2.png)
