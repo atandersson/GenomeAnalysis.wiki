@@ -28,10 +28,20 @@ The quality of the raw RNA-seq reads increased after Reads Preprocessing. The qu
 
 ![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_rna_raw_trimmed.png)
 
-<p align="center">Figure 5. Result from FastQC on the raw RNA-seq reads after trimming with Trimmomatic.</p>
+<p align="center">Figure 5. Results from FastQC on the raw RNA-seq reads after trimming with Trimmomatic.</p>
 
 ## DNA Assembly
+
+The SOAPdenovo assembly was successful without any major problems and the quality of the assembly got significantly better after GapCloser. SPAdes was more problematic as it kept running out of memory and more cores in UPPMAX were required. After running SPAdes and increasing the number of cores a few times, the assembly was successful.
+
 ## DNA Assembly Validation
+
+The *de novo* assemblies done in SOAPdenovo with GapCloser and SPAdes were of different quality. For SOAPdenovo there were 261 294 scaffolds made up of 86 862 967 bases and for SPAdes there were 1 164 864 scaffolds made up of 114 900 536 bases. From these statistics it seems that the SOAPdenovo assembly was of better quality. However, the reference assembly was just one scaffold made up of 3 380 749 bases which showed that both assemblies were of low quality in need of further processing. Due to time limitations, it was not possible to proceed with the assembly as a full assembly would have taken days.
+
+The results from MUMmer, shown in Figure 6 and Figure 7, revealed that the SPAdes assembly had more missalignments than the SOAPdenovo assembly. On the other hand, one could argue that the line in the SPAdes plot is straighter than the line in the SOAPdenovo plot and is an indication that the SPAdes assembly is of higher quality. My guess is that this is an artefact from the high number of SPAdes scaffolds and not higher quality. 
+
+Unfortunately, I could not analyze the SPAdes assembly and compare it with other assemblies in QUAST [in browser](http://quast.bioinf.spbau.ru/), my scaffolds file was too large (~160 MB and QUAST accepted files up to 100 MB). I did not have time to run the QUAST software in UPPMAX as I was already [behind](https://github.com/atandersson/GenomeAnalysis/wiki/Daily-Work-Log) in my [time schedule](https://github.com/atandersson/GenomeAnalysis/wiki/Project-plan), so I decided to trust my results from MUMmer and assume that the SOAPdenovo assembly was of higher quality.
+
 ## RNA Assembly
 ## Annotation
 ## Aligner
