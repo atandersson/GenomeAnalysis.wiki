@@ -69,3 +69,19 @@ After all steps of Maker2 were finished, a total of 35 candidate genes were foun
 TopHat was ran successfully for both fore- and hindlimb as well as the three different development stages, totaling a number of six seperate results, *accepted_hits.bam*. It was however hard to validate if everything was done correctly, as the outfiles consisted of thousands of lines of abbreviations.
 
 ## Differential Expression
+
+![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_log_fold_plot.png)
+
+<p align="center">Figure 8.</p>
+
+![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_lowest_pval_gene.png)
+
+<p align="center">Figure 9.</p>
+
+![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_pca.png)
+
+<p align="center">Figure 10.</p>
+
+https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_heatmap.png
+
+<p align="center">Figure 11.</p>
