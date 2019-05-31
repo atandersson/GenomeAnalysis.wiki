@@ -60,10 +60,14 @@ After HTSeq was done with the counting for each tissue and development stage, it
 
 >![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_log_fold_plot.png)<p align="center">Figure 8. Shrunk log2 fold plot of the different genes expressed in the samples. Significant genes are marked with red and insignificant genes with grey.</p>
 
+Looking att PITX1, the gene with the lowest p-value, we can see a clear seperation between fore- and hindlimb in Figure 9. Comparing between stages of development, there is no clear pattern in hindlimb (upper dots) but it seems that there is an increase over time in forelimb (lower dots).
 
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_lowest_pval_gene.png)<p align="center">Figure 9. The normalized counts in all samples for the gene with the lowest p-value, PITX1. Note that the upper dots are from hindlimb and the lower dots are from forelimb.</p>
 
->![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_lowest_pval_gene.png)<p align="center">Figure 9.</p>
+A principal component analysis (PCA) was performed and the results can be seen in Figure 10. The first principal component covers 80% of the variance in the samples and the second component covers 17% of the variance. Also here, a clear difference between the different samples can be seen.
 
->![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_pca.png)<p align="center">Figure 10.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_pca.png)<p align="center">Figure 10. The first (x-axis) and the second (y-axis) components from principal component analysis.</p>
 
->![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_heatmap.png)<p align="center">Figure 11.</p>
+As a last part of the visualization, the 35 genes from Maker2 and their expression levels were plotted as a heatmap which can be seen in Figure 11. There were a total of three genes with a p-value < 0.01, and these genes were PITX1, UBE2B and LOC107525399.
+
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_heatmap.png)<p align="center">Figure 11. Heatmap of the 35 genes from Maker2 and their expression in the six different samples.</p>
