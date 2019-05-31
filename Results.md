@@ -36,11 +36,11 @@ The SOAPdenovo assembly was successful without any major problems and the qualit
 
 ## DNA Assembly Validation
 
-The *de novo* assemblies done in SOAPdenovo with GapCloser and SPAdes were of different quality. For SOAPdenovo there were 261 294 scaffolds made up of 86 862 967 bases and for SPAdes there were 1 164 864 scaffolds made up of 114 900 536 bases. From these statistics it seems that the SOAPdenovo assembly was of better quality. However, the reference assembly was just one scaffold made up of 3 380 749 bases which showed that both assemblies were of low quality in need of further processing. Due to time limitations, it was not possible to proceed with the assembly as a full assembly would have taken days and I was already the student that has used up most UPPMAX resources in the course so far.
+The *de novo* assemblies done in SOAPdenovo with GapCloser and SPAdes were of different quality. For SOAPdenovo there were 261294 scaffolds made up of 86862967 bases and for SPAdes there were 1164864 scaffolds made up of 114900536 bases. From these statistics it seems that the SOAPdenovo assembly was of better quality. However, the reference assembly was just one scaffold made up of 3380749 bases which showed that both assemblies were of low quality in need of further processing. Due to time limitations, it was not possible to proceed with the assembly as a full assembly would have taken days and I was already the student that has used up most UPPMAX resources in the course so far.
 
 The results from MUMmer, shown in Figure 6 and Figure 7, revealed that the SPAdes assembly had more missalignments than the SOAPdenovo assembly. On the other hand, one could argue that the line in the SPAdes plot is straighter than the line in the SOAPdenovo plot and is an indication that the SPAdes assembly is of higher quality. My guess is that this is an artefact from the high number of SPAdes scaffolds and not higher quality. 
 
-Unfortunately, I could not analyze the SPAdes assembly and compare it with other assemblies in QUAST [in browser](http://quast.bioinf.spbau.ru/) and calculate N50 for my SPAdes assembly. My scaffolds file was too large (~160 MB and QUAST accepted files up to 100 MB). I did not have time to run the QUAST software in UPPMAX as I was already [behind](https://github.com/atandersson/GenomeAnalysis/wiki/Daily-Work-Log) in my [time schedule](https://github.com/atandersson/GenomeAnalysis/wiki/Project-plan). The calculated N50 for SOAPdenovo was 32 522.
+Unfortunately, I could not analyze the SPAdes assembly and compare it with other assemblies in QUAST [in browser](http://quast.bioinf.spbau.ru/) and calculate N50 for my SPAdes assembly. My scaffolds file was too large (~160 MB and QUAST accepted files up to 100 MB). I did not have time to run the QUAST software in UPPMAX as I was already [behind](https://github.com/atandersson/GenomeAnalysis/wiki/Daily-Work-Log) in my [time schedule](https://github.com/atandersson/GenomeAnalysis/wiki/Project-plan). The calculated N50 for SOAPdenovo was 32522.
 
 From all statistics I could produce I assumed that the SOAPdenovo assembly was of higher quality, even though SPAdes usually does better assemblies than SOAPdenovo.
 
@@ -53,6 +53,19 @@ From all statistics I could produce I assumed that the SOAPdenovo assembly was o
 <p align="center">Figure 7. MUMmerplot of SPAdes assembly compared to the reference after running NUCmer. Please note that the "noise" next to the y-axis is the name of each indivudual scaffold.</p>
 
 ## RNA Assembly
+
+RNA Assembly in Trinity ran successfully without any major problems, except for the paired and the unpaired reads which were unable to be ran simultaneously. The paired reads produced a total of 12149 transcripts and the unpaired reads produced a total of 957 transcripts, totaling 13106 transcripts in the combined results.
+
 ## Annotation
+
+Annotation with Maker2 was easier than most other softwares used in this project. Practically, it was more time consuming as everything was done manually, but the upside was that it was easier to follow the workflow of the pipeline.
+
+Two problems arose during Annotation. The first problem was students being unable to work in the config folder of AUGUSTUS. This was solved by creating a copy of the config folder and grant myself write permissions to the folder and changing the AUGUSTUS_CONFIG_PATH. The second problem was loading AUGUSTUS after loading Maker. As the two softwares used different versions of Perl, I was unable to run the AUGUSTUS step. This was solved by only loading Maker as Maker already includes AUGUSTUS.
+
+After all steps of Maker2 were finished, a total of 35 candidate genes were found in the outfile.
+
 ## Aligner
+
+TopHat was ran successfully for both fore- and hindlimb as well as the three different development stages, totaling a number of six seperate results, *accepted_hits.bam*. It was however hard to validate if everything was done correctly, as the outfiles consisted of thousands of lines of abbreviations.
+
 ## Differential Expression
