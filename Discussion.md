@@ -12,7 +12,7 @@ As I mentioned under the [Results](https://github.com/atandersson/GenomeAnalysis
 
 I have always been interested in epigenomics and the one thing I was looking forward to the most in this paper was the ChIP-seq analysis. In fact, it was the main reason why I picked the paper in the first place. Unfortunately, due to a lot of problems in the labs, I did not have time to run this part of the analysis. If I had more time I would **definitely** have wanted to do it. 
 
-I am pretty sure that my results from SPAdes (and SOAPdenovo) could have been better by improving the assembly. I also found out later that I used a non-existing SPAdes parameter, *--mp1-s* where the *-s* tag does not exist for *--mp*. The program still ran without any complaint but I ahve no idea how the software interpreted this parameter.
+I am pretty sure that my results from SPAdes (and SOAPdenovo) could have been better by improving the assembly. I also found out later that I used a non-existing SPAdes parameter, *--mp1-s* where the *-s* tag does not exist for *--mp*. The program still ran without any complaints but I have no idea how the software interpreted this parameter.
 
 I could also have ran Maker2 differently to see if I could find more. For instance, I could have trained SNAP just once or thrice instead of twice to see if I would get different results.
 
