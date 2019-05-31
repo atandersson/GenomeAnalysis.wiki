@@ -68,6 +68,6 @@ A principal component analysis (PCA) was performed and the results can be seen i
 
 >![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_pca.png)<p align="center">Figure 10. The first (x-axis) and the second (y-axis) components from principal component analysis.</p>
 
-As a last part of the visualization, the 35 genes from Maker2 and their expression levels were plotted as a heatmap which can be seen in Figure 11. There were a total of three genes with a p-value < 0.01, and these genes were PITX1, UBE2B and LOC107525399.
+As a last part of the visualization, the 35 genes from Maker2 and their expression levels were plotted as a heatmap which can be seen in Figure 11. There were a total of three genes with a p-value < 0.01, and these genes were PITX1 (p-value: 1.52e-95), UBE2B (p-value: 3.05e-03) and LOC107525399 (p-value: 5.80e-04). For biological interpretion of these genes, see the next section [Discussion](https://github.com/atandersson/GenomeAnalysis/wiki/Discussion).
 
 >![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_heatmap.png)<p align="center">Figure 11. Heatmap of the 35 genes from Maker2 and their expression in the six different samples.</p>
