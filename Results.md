@@ -10,25 +10,15 @@ Multiple statistics were calculated by FastQC. In general, the quality of the Il
 
 The quality of the raw RNA-seq reads increased after Reads Preprocessing. The quality scores across all bases before Trimmomatic can be seen in Figure 4 and after in Figure 5.
 
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_wgs.png)
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_wgs.png)<p align="center">Figure 1. Results from FastQC on the trimmed DNA reads.</p>
 
-<p align="center">Figure 1. Results from FastQC on the trimmed DNA reads.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_chip.png)<p align="center">Figure 2. Results from FastQC on the trimmed ChIP-seq reads.</p>
 
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_chip.png)
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_rna_trimmed.png)<p align="center">Figure 3. Results from FastQC on the given trimmed RNA-seq reads.</p>
 
-<p align="center">Figure 2. Results from FastQC on the trimmed ChIP-seq reads.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_rna_raw.png)<p align="center">Figure 4. Results from FastQC on the raw RNA-seq reads before trimming with Trimmomatic.</p>
 
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_rna_trimmed.png)
-
-<p align="center">Figure 3. Results from FastQC on the given trimmed RNA-seq reads.</p>
-
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_rna_raw.png)
-
-<p align="center">Figure 4. Results from FastQC on the raw RNA-seq reads before trimming with Trimmomatic.</p>
-
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_rna_raw_trimmed.png)
-
-<p align="center">Figure 5. Results from FastQC on the raw RNA-seq reads after trimming with Trimmomatic.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/FastQC_rna_raw_trimmed.png)<p align="center">Figure 5. Results from FastQC on the raw RNA-seq reads after trimming with Trimmomatic.</p>
 
 ## DNA Assembly
 
@@ -44,13 +34,9 @@ Unfortunately, I could not analyze the SPAdes assembly and compare it with other
 
 From all statistics I could produce I assumed that the SOAPdenovo assembly was of higher quality, even though SPAdes usually does better assemblies than SOAPdenovo.
 
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/soapdenovo.png)
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/soapdenovo.png)<p align="center">Figure 6. MUMmerplot of SOAPdenovo assembly compared to the reference after running NUCmer. Please note that the "noise" next to the y-axis is the name of each indivudual scaffold.</p>
 
-<p align="center">Figure 6. MUMmerplot of SOAPdenovo assembly compared to the reference after running NUCmer. Please note that the "noise" next to the y-axis is the name of each indivudual scaffold.</p>
-
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/spades.png)
-
-<p align="center">Figure 7. MUMmerplot of SPAdes assembly compared to the reference after running NUCmer. Please note that the "noise" next to the y-axis is the name of each indivudual scaffold.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/spades.png)<p align="center">Figure 7. MUMmerplot of SPAdes assembly compared to the reference after running NUCmer. Please note that the "noise" next to the y-axis is the name of each indivudual scaffold.</p>
 
 ## RNA Assembly
 
@@ -70,18 +56,14 @@ TopHat was ran successfully for both fore- and hindlimb as well as the three dif
 
 ## Differential Expression
 
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_log_fold_plot.png)
+After HTSeq was done with the counting for each tissue and development stage, it was time to visualize my results in R. Starting off, when I generated a shrunk log2 fold plot, I found three genes relevant in differentiating forelimb from hindlimb. These genes can be seen as red marks in Figure 8.
 
-<p align="center">Figure 8.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_log_fold_plot.png)<p align="center">Figure 8. Shrunk log2 fold plot of the different genes expressed in the samples. Significant genes are marked with red and insignificant genes with grey.</p>
 
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_lowest_pval_gene.png)
 
-<p align="center">Figure 9.</p>
 
-![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_pca.png)
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_lowest_pval_gene.png)<p align="center">Figure 9.</p>
 
-<p align="center">Figure 10.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_pca.png)<p align="center">Figure 10.</p>
 
-https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_heatmap.png
-
-<p align="center">Figure 11.</p>
+>![](https://github.com/atandersson/GenomeAnalysis/blob/master/results/R_heatmap.png)<p align="center">Figure 11.</p>
