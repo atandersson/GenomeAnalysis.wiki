@@ -16,6 +16,8 @@ I am pretty sure that my results from SPAdes (and SOAPdenovo) could have been be
 
 I could also have ran Maker2 differently to see if I could find more. For instance, I could have trained SNAP just once or thrice instead of twice to see if I would get different results.
 
+When it comes to the Wiki, I wish I had more time to explain which parameters I picked and why for the [Analyses](https://github.com/atandersson/GenomeAnalysis/wiki/Analyses) part. Luckily for me, the software tutorials/manuals still explain what each parameter does. This makes it possible to still see what I have done even though I can justify why.
+
 ## Ending Note
 
 I have learnt that doing bioinformatics is far from an easy job. There are a multitude of softwares out there, none like the other. Even though the softwares do their job correctly, it is not easy knowing how to use it in the right way.
