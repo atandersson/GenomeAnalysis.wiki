@@ -21,3 +21,8 @@
 | May 21 | Trying to use DESeq2 with a new approach, but it didn't work. Editing the GitHub wiki. UPPMAX support found the solution to the Augustus problem: Maker and Augustus uses different version of Perl -> load Maker only as it includes Augustus. |
 | May 23 | Running DESeq2 successfully in R. |
 | May 24 | Working on Wiki, including adding the necessary subpages. |
+| May 26 | Working on Wiki |
+| May 27 | Working on Wiki (Analyses) and made the presentation |
+| May 28 | Rehearsed the presentation. |
+| May 29 | Held the presentation (could have gone worse!) |
+| May 30 | Working on Wiki (Results and Discussion) |
